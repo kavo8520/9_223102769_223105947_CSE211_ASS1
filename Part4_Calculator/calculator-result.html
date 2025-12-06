@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculation Result</title>
+</head>
+<body>
+
+<main>
+    <h1>Calculation Result</h1>
+
+    <section>
+        <h2>Your Calculation:</h2>
+
+        <dl>
+            <dt>First Number</dt>
+            <dd id="num1"></dd>
+
+            <dt>Operation</dt>
+            <dd id="op"></dd>
+
+            <dt>Second Number</dt>
+            <dd id="num2"></dd>
+
+            <dt>Result</dt>
+            <dd id="result"></dd>
+        </dl>
+    </section>
+
+    <p><a href="calculator.html">Back to Calculator</a></p>
+    <p><a href="index.html">Homepage</a></p>
+</main>
+
+<script>
+    // Read parameters from the URL
+    const params = new URLSearchParams(window.location.search);
+    const n1 = parseFloat(params.get("num1"));
+    const n2 = parseFloat(params.get("num2"));
+    const op = params.get("operation");
+
+    // Display original inputs
+    document.getElementById("num1").textContent = isNaN(n1) ? "" : n1;
+    document.getElementById("num2").textContent = isNaN(n2) ? "" : n2;
+    document.getElementById("op").textContent = op;
+
+    // Calculate result
+    let answer = "";
+
+    switch(op) {
+        case "add": answer = n1 + n2; break;
+        case "subtract": answer = n1 - n2; break;
+        case "multiply": answer = n1 * n2; break;
+        case "divide": answer = n1 / n2; break;
+        case "power": answer = Math.pow(n1, n2); break;
+        case "percent": answer = (n1 / 100) * n2; break;
+        case "sqrt": answer = Math.sqrt(n1); break;
+        default: answer = "No operation selected";
+    }
+
+    // Display result
+    document.getElementById("result").textContent = answer;
+
+    // Save history
+    let history = JSON.parse(localStorage.getItem("calcHistory")) || [];
+
+    let record = "";
+
+    if (op === "sqrt") {
+        record = `√${n1} = ${answer}`;
+    } else {
+        record = `${n1} ${op} ${n2} = ${answer}`;
+    }
+
+    history.push(record);
+    localStorage.setItem("calcHistory", JSON.stringify(history));
+</script>
+
+</body>
+</html>

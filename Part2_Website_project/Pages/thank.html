@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You Page</title>
+</head>
+<body>
+
+  <!-- header (same as other pages) -->
+  <header>
+    <h1>CSE211 Web Programming</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="registration.html">Registration</a> |
+      <a href="dashboard.html">Student Dashboard</a>
+    </nav>
+  </header>
+
+  <!-- breadcrumb navigation -->
+  <nav>
+    <p>Home &gt; Registration &gt; Thank You</p>
+  </nav>
+
+  <!-- main content -->
+  <main>
+    <section>
+      <h2>Thank You for Registration!</h2>
+      <p>Hello Student,</p>
+      <p>We have received your registration. You will receive a confirmation email shortly.</p>
+    </section>
+
+    <section>
+      <h3>Submission Summary</h3>
+      <dl>
+        <dt>Full Name:</dt>
+        <dd><!-- example: --> <script>document.write(decodeURIComponent(location.search.split('fullName=')[1]?.split('&')[0] || 'N/A'));</script></dd>
+
+        <dt>Email:</dt>
+        <dd><script>document.write(decodeURIComponent(location.search.split('email=')[1]?.split('&')[0] || 'N/A'));</script></dd>
+
+        <dt>Student ID:</dt>
+        <dd><script>document.write(decodeURIComponent(location.search.split('studentID=')[1]?.split('&')[0] || 'N/A'));</script></dd>
+
+        <dt>Reference Number:</dt>
+        <dd>#REG20251128</dd>
+
+        <dt>Submission Date:</dt>
+        <dd><time datetime="2025-11-28T19:47">28 November 2025, 7:47 PM</time></dd>
+      </dl>
+    </section>
+
+    <section>
+      <h3>Next Steps</h3>
+      <ul>
+        <li>Check your email for confirmation and login credentials.</li>
+        <li>Access your student dashboard to view course materials.</li>
+        <li>Prepare for orientation and course start date.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Registration Timeline</h3>
+      <ol>
+        <li>Step 1: Submit Registration Form</li>
+        <li>Step 2: Receive Confirmation Email</li>
+        <li>Step 3: Access Dashboard</li>
+        <li>Step 4: Begin Courses</li>
+      </ol>
+    </section>
+
+    <section>
+      <h3>Navigation</h3>
+      <p><a href="index.html">Return to Homepage</a></p>
+      <p><a href="dashboard.html">Go to Student Dashboard</a></p>
+    </section>
+
+    <section>
+      <h3>Contact Information</h3>
+      <address>
+        CSE211 Web Programming Team<br>
+        Galala University<br>
+        Email: support@cse211.edu.eg<br>
+        Phone: +20 100 123 4567
+      </address>
+    </section>
+  </main>
+
+  <!-- footer (same as other pages) -->
+  <footer>
+    <p>&copy; 2025 CSE211 Web Programming. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+
+<!-- ai helped us here in understanding the structure and functionality of the calculator and how to make a history for the calculator -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scientific Calculator</title>
+</head>
+<body>
+    <h1>Scientific Calculator</h1>
+
+    <form action="calculator-result.html" method="get">
+        <fieldset>
+            <legend>Inputs</legend>
+            <label for="num1">First Number:</label>
+            <input type="number" id="num1" name="num1" required>
+            <br><br>
+
+            <label for="num2">Second Number:</label>
+            <input type="number" id="num2" name="num2" required>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Basic Operations</legend>
+            <label><input type="radio" name="operation" value="add" required> Add</label>
+            <label><input type="radio" name="operation" value="subtract"> Subtract</label>
+            <label><input type="radio" name="operation" value="multiply"> Multiply</label>
+            <label><input type="radio" name="operation" value="divide"> Divide</label>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Advanced Operations</legend>
+            <label><input type="radio" name="operation" value="power"> Power</label>
+            <label><input type="radio" name="operation" value="sqrt"> Square Root</label>
+            <label><input type="radio" name="operation" value="percent"> Percentage</label>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Memory Functions</legend>
+            <button type="submit" name="memory" value="store">Store</button>
+            <button type="submit" name="memory" value="recall">Recall</button>
+            <button type="submit" name="memory" value="clear">Clear</button>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Hidden Fields</legend>
+            <input type="hidden" name="memory_value" value="0">
+            <input type="hidden" name="last_result" value="0">
+        </fieldset>
+        <br>
+
+        <button type="reset">Clear All</button>
+        <button type="submit">Equals</button>
+    </form>
+
+    <br>
+    <fieldset>
+    <legend>Calculation History</legend>
+    <ol id="history-list"></ol>
+</fieldset>
+
+<script>
+    const historyList = document.getElementById("history-list");
+    const history = JSON.parse(localStorage.getItem("calcHistory")) || [];
+
+    history.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        historyList.appendChild(li);
+    });
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculation Result</title>
+</head>
+<body>
+    <main>
+        <h1>Calculation Result</h1>
+
+        <section>
+            <h2>Your Calculation:</h2>
+            <dl>
+                <dt>First Number</dt>
+                <dd></dd>
+                <dt>Operation</dt>
+                <dd></dd>
+                <dt>Second Number</dt>
+                <dd></dd>
+                <dt>Result</dt>
+                <dd></dd>
+            </dl>
+        </section>
+
+        <p><a href="calculator.html">Back to Calculator</a></p>
+        <p><a href="index.html">Home</a></p>
+    </main>
+</body>
+</html>

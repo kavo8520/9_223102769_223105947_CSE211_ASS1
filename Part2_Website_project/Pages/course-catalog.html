@@ -1,0 +1,249 @@
+<!--We asked ai what are the key conecpts when it comes to web programming like algining some parts in the website-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course Catalog</title>
+</head>
+
+<body>
+    <header>
+        <h1>CSE211 Web Programming - Course Catalog</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="course-catalog.html">Course Catalog</a>
+            <a href="registeration.html">Registration</a>
+            <a href="contact.html">Contact Me</a>
+            <a href="https://gu.edu.eg" target="_blank">Galala University</a>
+        </nav>
+
+    </header>
+    <p>Home >  Course Catalog</p>    
+
+    <main>
+        <aside>
+        <h2>Filters</h2>
+        <form action="#" method="get">
+        <fieldset>
+        <legend>Category</legend>
+        <label><input type="checkbox" name="cat" value="web"> Web</label><br>
+        <label><input type="checkbox" name="cat" value="programming"> Programming</label><br>
+        <label><input type="checkbox" name="cat" value="design"> Design</label>
+        </fieldset>
+        
+        
+        <fieldset>
+        <legend>Level</legend>
+        <label><input type="radio" name="level" value="beginner"> Beginner</label><br>
+        <label><input type="radio" name="level" value="intermediate"> Intermediate</label><br>
+        <label><input type="radio" name="level" value="advanced"> Advanced</label>
+        </fieldset>
+        
+        <!--Duration button-->
+        <label for="duration">Duration:</label>
+        <select id="duration" name="duration">
+        <option value="any">Any</option>
+        <option value="short">&lt; 5 hours</option>
+        <option value="medium">5-10 hours</option>
+        <option value="long">10+ hours</option>
+        </select>
+        
+        <!--Rating button-->
+        <p>
+        <label for="rating">Minimum rating:</label>
+        <input id="rating" name="rating" type="range" min="1" max="5">
+        </p>
+        
+        <!--Apply filters button-->
+        <button type="submit">Apply Filters</button>
+        </form>
+        </aside>
+        <section aria-labelledby="catalog-heading">
+            <h2 id="catalog-heading">Course Display</h2>
+
+            <!--Course 1-->
+            <article>
+                <figcaption>Intro to HTML &amp; CSS</figcaption>
+            
+                <h3>HTML &amp; CSS Basics</h3>
+                <p>Learn the fundamentals of building web pages using HTML5 and CSS3.</p>
+                <p><strong>Instructor:</strong> John Doe</p>
+                <dl>
+                <dt>Duration</dt><dd>6 hours</dd>
+                <dt>Level</dt><dd>Beginner</dd>
+                <dt>Price</dt><dd>$20</dd>
+                </dl>
+                <p>Rating: ★★★★☆</p>
+                <ul>
+                <li>Responsive basics</li>
+                <li>Semantic markup</li>
+                </ul>
+                <p><a href="course-detail.html">View Details</a></p>
+            </article>
+                
+                <!--Course 2-->
+            <article>
+                <figure>
+                <img src="../Images/js.png" width="160" alt="JavaScript course image">
+                <figcaption>JavaScript Fundamentals</figcaption>
+                </figure>
+                <h3>JavaScript Fundamentals</h3>
+                <p>Master core JS concepts with hands-on examples.</p>
+                <p><strong>Instructor:</strong> Sarah Ali</p>
+                <dl>
+                <dt>Duration</dt><dd>8 hours</dd>
+                <dt>Level</dt><dd>Beginner</dd>
+                <dt>Price</dt><dd>$25</dd>
+                </dl>
+                <p>Rating: ★★★★☆</p>
+                <ul>
+                <li>DOM manipulation</li>
+                <li>ES6 features</li>
+                </ul>
+                <p><a href="course-detail.html">View Details</a></p>
+            </article>        
+           
+                <!--Course 3-->
+            <article>
+                <figure>
+                <img src="../Images/python1.jpg" width="140" alt="Python course image">
+                <figcaption>Python Programming</figcaption>
+                </figure>
+                <h3>Python Programming</h3>
+                <p>Introductory course covering Python syntax and logic.</p>
+                <p><strong>Instructor:</strong> Mark William</p>
+                <dl>
+                <dt>Duration</dt><dd>12 hours</dd>
+                <dt>Level</dt><dd>Intermediate</dd>
+                <dt>Price</dt><dd>$40</dd>
+                </dl>
+                <p>Rating: ★★★★★</p>
+                <ul>
+                <li>Data structures</li>
+                <li>Problem solving</li>
+                </ul>
+                <p><a href="course-detail.html">View Details</a></p>
+            </article>
+
+                <!--Course 4-->
+            <article>
+                <figure>
+                <img src="../Images/db.jpeg" width="140" alt="Databases course image">
+                <figcaption>Advanced Databases</figcaption>
+                </figure>
+                <h3>Advanced Databases</h3>
+                <p>Learn SQL optimization and advanced DB design.</p>
+                <p><strong>Instructor:</strong> Dr. Karim</p>
+                <dl>
+                <dt>Duration</dt><dd>10 hours</dd>
+                <dt>Level</dt><dd>Advanced</dd>
+                <dt>Price</dt><dd>$50</dd>
+                </dl>
+                <p>Rating: ★★★★☆</p>
+                <ul>
+                <li>Normalization</li>
+                <li>Query tuning</li>
+                </ul>
+                <p><a href="course-detail.html">View Details</a></p>
+            </article>    
+                    
+
+                <!--Course 5-->
+            <article>
+                <figure>
+                <img src="../Images/ux ui.jpeg" width="150" alt="UX course image">
+                <figcaption>UX Design Essentials</figcaption>
+                </figure>
+                <h3>UX Design Essentials</h3>
+                <p>Principles of usable and accessible interfaces.</p>
+                <p><strong>Instructor:</strong> Lina Farouk</p>
+                <dl>
+                <dt>Duration</dt><dd>7 hours</dd>
+                <dt>Level</dt><dd>Intermediate</dd>
+                <dt>Price</dt><dd>$30</dd>
+                </dl>
+                <p>Rating: ★★★☆☆</p>
+                <ul>
+                <li>User research</li>
+                <li>Prototyping</li>
+                </ul>
+                <p><a href="course-detail.html">View Details</a></p>
+                </article>
+                
+                <!--Course 6-->
+                <article>
+                <figure>
+                <img src="../Images/react.jpg" width="150" alt="React course image">
+                <figcaption>React for Developers</figcaption>
+                </figure>
+                <h3>React for Developers</h3>
+                <p>Build modern single-page applications using React.</p>
+                <p><strong>Instructor:</strong> Ahmed Samir</p>
+                <dl>
+                <dt>Duration</dt><dd>15 hours</dd>
+                <dt>Level</dt><dd>Advanced</dd>
+                <dt>Price</dt><dd>$60</dd>
+                </dl>
+                <p>Rating: ★★★★★</p>
+                <ul>
+                <li>Components &amp; state</li>
+                <li>Routing &amp; hooks</li>
+                </ul>
+                <p><a href="course-detail.html">View Details</a></p>
+                </article>
+
+                <!-------------------------------------------------------------------->
+                <table border="6" align="">
+                    <caption>Course Comparison</caption>
+                    <thead>
+                    <tr align="center">
+                    <th>Course Name</th>
+                    <th>Price</th>
+                    <th>Duration</th>
+                    <th>Level</th>
+                    <th>Rating</th>
+                    <th>Enrollment</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr align="center">
+                    <td>HTML &amp; CSS Basics</td>
+                    <td>$20</td>
+                    <td>6 hours</td>
+                    <td>Beginner</td>
+                    <td>4.0</td>
+                    <td>120</td>
+                    </tr>
+                    <tr align="center">
+                    <td>JavaScript Fundamentals</td>
+                    <td>$25</td>
+                    <td>8 hours</td>
+                    <td>Beginner</td>
+                    <td>4.2</td>
+                    <td>200</td>
+                    </tr>
+                    <tr>
+                    <td colspan="2">Python Programming (special bundle)</td>
+                    <td align="center">12 hours</td>
+                    <td align="center">Intermediate</td>
+                    <td align="center">5.0</td>
+                    <td align="center">340</td>
+                    </tr>
+                    </tbody>
+
+                    <footer>
+                        <p><b>CSE211 Web Programming - Assignment</b></p>
+                    </footer>
+                </table>
+                    
+                    
+                    
+                    
+                    
+        
+                    
+        </section>          
+    </body>    
+</html>
